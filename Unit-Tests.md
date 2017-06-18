@@ -1,0 +1,1 @@
+Coming soon - information about unit testing with focus on QueryFilter which allows defining filters for Sqlite and inmemory collections at the same time (for Mock implementation).
