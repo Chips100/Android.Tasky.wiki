@@ -5,7 +5,8 @@
 # Tables
 ## Task
 * Title: TEXT
-* Done: INTEGER (Boolean)
+* CreatedOn: INTEGER (Date)
+* DoneOn: INTEGER (Date)
 * Priority: INTEGER
 * PostponedUntil: INTEGER (Date) NULLABLE
 * CreatedFromRecurringTaskId INTEGER NULLABLE REFERENCES RecurringTask(Id)
